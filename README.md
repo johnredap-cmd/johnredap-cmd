@@ -25,10 +25,25 @@ Final-year Management Technology and Information Systems student at Port Said Un
 
 ## Education & Certifications
 
-- **BSc Management Technology and Information Systems**, Port Said University, expected 2027 (GPA 3.3)
-- **NTI Full Stack PHP Development Scholarship**, supported by ITIDA (Aug-Sep 2026)
-- **Aspire Leaders Program**, Cohort 3 (2026)
-- **Software Engineering Intensive Track**, Programming Advices (C++, algorithms, OOP)
+- **BSc Management Technology and Information Systems** | Port Said University | expected 2027 (GPA 3.33)
+- **NTI Full Stack PHP Development Scholarship** | ITIDA-supported | Aug 2026 - Sep 2026
+- **Aspire Leaders Program** | Cohort 3 | 2026
+- **Software Engineering Intensive Track** | Programming Advices
+  - Completed an industry-focused program combining computer science fundamentals with hands-on development in algorithms, C++, and object-oriented design (OOP).
+  - Built real-world systems (banking and ATM) with emphasis on clean architecture, modular design and scalable solutions.
+
+## Experience
+
+- **Summer Internship** | CIB | Jul 2026
+- **Summer Internship** | EGBANK | Aug 2026
+- **Summer Internship** | Banque Misr | Sep 2026
+- **Security Operations Manager** | 6 of October | Jul 2024 - Oct 2024
+  - Enforced operating policies and coordinated team leadership and safety to keep day-to-day operations running smoothly.
+  - Managed personnel and resolved conflicts to maintain operational stability in high-pressure environments.
+- **Organizer** | Ministry of Youth and Sports (EYE) | Jul 2025 - Present
+  - Plan and organize youth-focused events and campaigns that support community engagement and development.
+- **Public Relations** | DYS | May 2025 - Jul 2025
+  - Managed communication channels, organized events and built professional partnerships.
 
 ## Selected Projects
 
